@@ -28,4 +28,4 @@ formatted with Pint, and run through a GitHub Actions matrix on Linux and Window
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/moatazmosa/)
+[LinkedIn](https://www.linkedin.com/in/moatazmoussa/)
