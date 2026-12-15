@@ -26,14 +26,6 @@ formatted with Pint, and run through a GitHub Actions matrix on Linux and Window
 
 ---
 
-## Selected projects
-
-**[transportation-management-app](https://github.com/moataz-01/transportation-management-app)** — Laravel 12 and Filament v4 app for transport operations. Driver and vehicle scheduling with overlap prevention, an availability checker and a cached KPI dashboard, backed by a Pest suite at 85% coverage.
-
-**[filament-admin-dashboard](https://github.com/moataz-01/filament-admin-dashboard)** — Laravel 11 and Filament 3 admin starter. Role-based access with filament-shield, media library, health monitoring, audit trail and Laravel Pulse.
-
----
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/moatazmosa/)
